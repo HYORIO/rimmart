@@ -21,6 +21,10 @@ font-family: "Roboto Mono", monospace;*/
     --primary-10:#FFFFFF;
 }
 
+body{
+    overflow-x: hidden;
+}
+
 *{
     font-family: "Roboto Mono", sans-serif;
     box-sizing: border-box;
@@ -71,7 +75,7 @@ font-family: "Roboto Mono", monospace;*/
 
 .hero-block{
     height: 960px;
-    background-image:url(./assets/Rectangle.png);
+    background-image:url(../assets/Rectangle.png);
     background-repeat:no-repeat;
     position: relative;
     margin-bottom: 100px;
@@ -248,7 +252,7 @@ font-family: "Roboto Mono", monospace;*/
 }
 
 .img-ring{
-    background-image: url(./assets/Image\ \(4\).png);
+    background-image: url(../assets/Image\ \(4\).png);
 }
 
 .collections{
@@ -263,23 +267,23 @@ font-family: "Roboto Mono", monospace;*/
 }
 
 .ear-rings{
-    background-image: url(./assets/Image\ \(5\).png);
+    background-image: url(../assets/Image\ \(5\).png);
 }
 
 .bracelet{
-    background-image: url(./assets/Rectangle\ \(1\).png);
+    background-image: url(../assets/Rectangle\ \(1\).png);
 }
 
 .rings{
-    background-image: url(./assets/Image\ \(6\).png);
+    background-image: url(../assets/Image\ \(6\).png);
 }
 
 .woman{
-    background-image: url(./assets/Image\ \(7\).png);
+    background-image: url(../assets/Image\ \(7\).png);
 }
 
 .cool-rings{
-    background-image: url(./assets/Rectangle\ \(2\).png);
+    background-image: url(../assets/Rectangle\ \(2\).png);
 }
 
 .footer-text-navigation{
