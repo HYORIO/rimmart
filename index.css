@@ -309,7 +309,7 @@ font-family: "Roboto Mono", monospace;*/
 
 }
 
-.column{
+.footer-text-column{
     display: flex;
     flex-direction:column;
     gap: 20px;
@@ -347,7 +347,7 @@ font-family: "Roboto Mono", monospace;*/
     color: var(--primary-60);
 }
 
-.media-block{
+.footer-media-block{
     display: flex;
     flex-direction: column;
     gap: 27px;
@@ -370,14 +370,14 @@ font-family: "Roboto Mono", monospace;*/
     color: var(--primary-60); 
 }
 
-.footer-footer{
+.footer-pages{
     display: flex;
     gap: 82px;
     justify-content: center;
     padding-bottom: 50px;
 }
 
-.footer-footer-text{
+.footer-pages-text{
     color: var(--primary-60);
     opacity: 75%;
     font-size: 16px;
