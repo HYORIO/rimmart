@@ -369,3 +369,16 @@ font-family: "Roboto Mono", monospace;*/
     font-size: 16px;
     color: var(--primary-60); 
 }
+
+.footer-footer{
+    display: flex;
+    gap: 82px;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+
+.footer-footer-text{
+    color: var(--primary-60);
+    opacity: 75%;
+    font-size: 16px;
+}
