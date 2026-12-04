@@ -3,4 +3,28 @@
         padding-left: 100px;
         padding-right: 100px;
     }
+
+    .header-texts{
+        margin-right: 0px;
+}
+
+.header-icons{
+        padding-left: 0px;
+}
+
+.header{
+gap: 231px;
+}
+
+.hero-block-container{
+    left: 100px;
+}
+
+.new-collection-svg{
+    width: 980px;
+}
+
+.hero-block{
+    background-position: center;
+}
 }
