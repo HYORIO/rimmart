@@ -139,7 +139,7 @@ body{
 }
 
 .action{
-        opacity: 100%;
+    opacity: 100%;
     width: 20px;
     height: 20px;
 }
@@ -388,4 +388,10 @@ body{
     color: var(--primary-60);
     opacity: 75%;
     font-size: 16px;
+}
+
+.media-icons{
+    display: flex;
+    gap: 10px;
+    align-items: center;
 }

@@ -27,4 +27,42 @@ gap: 231px;
 .hero-block{
     background-position: center;
 }
+
+.gold-ring-img{
+    width: 347px;
+    height: 265px;
+}
+
+.gold-bracelet-img{
+    width: 346px;
+    height: 275px;
+}
+
+.ring-discription{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.arrow-rignt{
+    right: -80px;
+    top: 323px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 22.5px;
+    padding-right: 22.5px;
+    width: 60px;
+    height: 60px;
+}
+
+.arrow-left{
+    left: -80px;
+    top: 323px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 22.5px;
+    padding-right: 22.5px;
+    width: 60px;
+    height: 60px;
+}
 }
