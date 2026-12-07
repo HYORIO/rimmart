@@ -150,6 +150,8 @@ body{
 }
 
 .card{
+    display: flex;
+    flex-direction: column;
     background-color: var(--primary-10);
     gap: 39px;
     border-radius: 20px;
