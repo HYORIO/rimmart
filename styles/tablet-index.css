@@ -1,0 +1,90 @@
+@media (max-width:900px) {
+.container{
+    padding-left: 70px;
+    padding-right: 70px;
+}
+
+.header-texts{
+    display: none;
+}
+
+.rimmart-logo{
+    width: 118px;
+    height: 28px;
+}
+
+.header-icons{
+    display: none;
+}
+
+.burger-menu{
+    display: flex;
+    width: 40px;
+    height: 40px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-block {
+    background-position: -225px center;
+}
+
+.new-collection-svg{
+    width: 714px;
+    height: 75px;
+}
+
+.button{
+    width:157px;
+    height: 66px;
+}
+
+.best-sellers-text{
+    font-size: 26px;
+}
+
+.best-sellers-round{
+    width: 15px;
+    height: 15px;
+}
+
+.action{
+    width: 17px;
+    height: 17px;
+}
+
+.SALE{
+    font-size: 20px;
+}
+
+.ring-material{
+    font-size: 20px;
+}
+
+.new-price{
+    font-size: 20px;
+}
+
+.old-price{
+    font-size: 16px;
+}
+
+.price{
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+.heart{
+    width: 20px;
+    height: 20px;
+}
+
+.basket{
+    width: 20px;
+    height: 20px;
+}
+}

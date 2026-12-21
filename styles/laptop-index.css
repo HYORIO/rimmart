@@ -62,4 +62,27 @@ gap: 231px;
     width: 60px;
     height: 60px;
 }
+
+.footer-main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 50px;
+}
+
+.laptop-footer-media-block{
+    display: flex;
+    justify-content: end;
+}
+
+.footer-media-block{
+    width: fit-content;
+}
+
+.second-media-block{
+    gap: 30px;
+}
+
+.instagram{
+    gap: 40px;
+}
 }
