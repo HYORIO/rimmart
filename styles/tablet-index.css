@@ -87,4 +87,57 @@
     width: 20px;
     height: 20px;
 }
+
+.sale-box{
+    width: 75px;
+    height: 46px;
+}
+
+.arrow-left{
+    left: -65px;
+    top: 301px;
+}
+
+.arrow-rignt{
+    right: -65px;
+    top: 301px;
+}
+
+.gold-ring-img{
+    width: 220px;
+    height: 220px;
+}
+
+.gold-bracelet-img{
+    width: 220px;
+    height: 220px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--primary-10);
+    gap: 20px;
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.price{
+    gap: 0px;
+}
+
+.new-price{
+    margin-top: 0px;
+}
+
+.old-price{
+    margin-top: 0px;
+}
+
+.cards{
+    gap: 20px;
+}
 }

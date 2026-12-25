@@ -169,14 +169,6 @@ body{
     height: 52px;
 }
 
-.new-price{
-    color: var(--primary-40);
-}
-
-.old-price{
-    color: var(--primary-40);
-}
-
 .ring-material{
     color: var(--primary-40);
     font-size: 24px;
@@ -201,6 +193,7 @@ body{
 .new-price{
     font-size: 24px;
     margin-top: 20px;
+    color: var(--primary-40);
 }
 
 .old-price{
